@@ -1,0 +1,170 @@
+<svg viewBox="0 0 900 284" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="65%" stop-color="#0f1722" />
+      <stop offset="100%" stop-color="#081c18" />
+    </linearGradient>
+    <linearGradient id="greenCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff66" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#00ff66" fill-opacity="0.1" />
+    </pattern>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bar1Clip"><rect x="542" y="182" width="272" height="7" rx="3.5" /></clipPath>
+    <clipPath id="bar2Clip"><rect x="542" y="218" width="245" height="7" rx="3.5" /></clipPath>
+    <clipPath id="bar3Clip"><rect x="542" y="254" width="166" height="7" rx="3.5" /></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .key { fill: #00ff66; font-size: 12px; font-weight: 700; }
+    .val { fill: #e6edf3; font-size: 12px; }
+    .muted { fill: #8b949e; font-size: 11px; }
+    .accent { fill: #00e5ff; font-size: 12px; }
+
+    .stage-box { fill: #121a24; stroke: #30363d; stroke-width: 1.4; }
+    .s1 { animation: stageGlow 3.2s ease-in-out infinite 0s; }
+    .s2 { animation: stageGlow 3.2s ease-in-out infinite 0.8s; }
+    .s3 { animation: stageGlow 3.2s ease-in-out infinite 1.6s; }
+    .s4 { animation: stageGlow 3.2s ease-in-out infinite 2.4s; }
+
+    .pipe-line { stroke: #30363d; stroke-width: 1.8; }
+    .pipe-pulse {
+      stroke: #00ff66; stroke-width: 2.2; stroke-linecap: round;
+      stroke-dasharray: 8 24;
+      animation: pipeFlow 1.4s linear infinite;
+    }
+    .blink { animation: blink 1.1s step-end infinite; }
+
+    @keyframes stageGlow {
+      0%, 100% { stroke: #30363d; fill: #121a24; }
+      25% { stroke: #00ff66; fill: #0d261e; }
+    }
+    @keyframes pipeFlow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+  </style>
+
+  
+  <rect x="2" y="2" width="896" height="280" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.4" />
+  <rect x="2" y="2" width="896" height="280" rx="14" fill="url(#dotGrid)" />
+
+  
+  <text x="26" y="30" class="mono" font-size="12" fill="#00e5ff">&gt;_ whoami --verbose</text>
+  <line x1="24" y1="42" x2="500" y2="42" stroke="#30363d" stroke-width="1" />
+
+  <text x="26" y="70" class="mono key">NAME</text>
+  <text x="128" y="70" class="mono val">Veeresh Mulge (Charlie)</text>
+
+  <text x="26" y="98" class="mono key">BASE</text>
+  <text x="128" y="98" class="mono val">Bengaluru, India (IST)</text>
+
+  <text x="26" y="126" class="mono key">TRACK</text>
+  <text x="128" y="126" class="mono accent">Aspiring AI / ML Engineer</text>
+
+  <text x="26" y="154" class="mono key">DOMAINS</text>
+  <text x="128" y="154" class="mono val">NLP • Recommender Systems • Applied ML</text>
+
+  <text x="26" y="182" class="mono key">TOOLKIT</text>
+  <text x="128" y="182" class="mono val">Python • C/C++ • Scikit-learn • Pandas • Linux</text>
+
+  <text x="26" y="210" class="mono key">TOP BUILDS</text>
+  <text x="128" y="210" class="mono val">toxic-comment-moderator • instacart-recommender</text>
+  <text x="128" y="229" class="mono val">krishilink</text>
+
+  <text x="26" y="258" class="mono key">OPEN TO</text>
+  <text x="128" y="258" class="mono accent">ML Internships • Hackathons • Open Source</text>
+
+  
+  <line x1="518" y1="22" x2="518" y2="262" stroke="#30363d" stroke-dasharray="4 4" />
+
+  
+  <text x="542" y="30" class="mono muted">ML_PIPELINE // LIVE ARCHITECTURE</text>
+  <line x1="542" y1="42" x2="874" y2="42" stroke="#30363d" stroke-width="1" />
+
+  
+  <line x1="610" y1="77" x2="630" y2="77" class="pipe-line" />
+  <line x1="698" y1="77" x2="718" y2="77" class="pipe-line" />
+  <line x1="786" y1="77" x2="806" y2="77" class="pipe-line" />
+  <g filter="url(#neon)">
+    <line x1="610" y1="77" x2="630" y2="77" class="pipe-pulse" />
+    <line x1="698" y1="77" x2="718" y2="77" class="pipe-pulse" />
+    <line x1="786" y1="77" x2="806" y2="77" class="pipe-pulse" />
+  </g>
+
+  
+  <rect x="542" y="56" width="68" height="42" rx="7" class="stage-box s1" />
+  <text x="576" y="74" text-anchor="middle" class="mono" font-size="10" fill="#00ff66">01</text>
+  <text x="576" y="89" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3" font-weight="700">DATA</text>
+
+  <rect x="630" y="56" width="68" height="42" rx="7" class="stage-box s2" />
+  <text x="664" y="74" text-anchor="middle" class="mono" font-size="10" fill="#00e5ff">02</text>
+  <text x="664" y="89" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3" font-weight="700">TRAIN</text>
+
+  <rect x="718" y="56" width="68" height="42" rx="7" class="stage-box s3" />
+  <text x="752" y="74" text-anchor="middle" class="mono" font-size="10" fill="#00ff66">03</text>
+  <text x="752" y="89" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3" font-weight="700">EVAL</text>
+
+  <rect x="806" y="56" width="68" height="42" rx="7" class="stage-box s4" />
+  <text x="840" y="74" text-anchor="middle" class="mono" font-size="10" fill="#00e5ff">04</text>
+  <text x="840" y="89" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3" font-weight="700">SHIP</text>
+
+  
+  <circle cx="548" cy="117" r="3.5" fill="#00ff66" class="blink" />
+  <text x="559" y="121" class="mono muted">iterating: feature eng → model eval → deployment</text>
+
+  
+  <line x1="542" y1="136" x2="874" y2="136" stroke="#30363d" stroke-dasharray="3 3" />
+  <text x="542" y="155" class="mono muted">CURRENT_FOCUS // RADAR</text>
+
+  
+  <text x="542" y="175" class="mono" font-size="11.5" fill="#e6edf3">Classical ML &amp; Feature Eng.</text>
+  <text x="874" y="175" text-anchor="end" class="mono" font-size="10.5" fill="#00ff66">CORE</text>
+  <rect x="542" y="182" width="332" height="7" rx="3.5" fill="#161b22" />
+  <g clip-path="url(#bar1Clip)">
+    <rect x="542" y="182" width="272" height="7" rx="3.5" fill="url(#greenCyan)" />
+    <rect x="480" y="182" width="70" height="7" fill="url(#shimmer)">
+      <animate attributeName="x" from="480" to="880" dur="2.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <text x="542" y="211" class="mono" font-size="11.5" fill="#e6edf3">NLP &amp; Recommender Systems</text>
+  <text x="874" y="211" text-anchor="end" class="mono" font-size="10.5" fill="#00e5ff">BUILDING</text>
+  <rect x="542" y="218" width="332" height="7" rx="3.5" fill="#161b22" />
+  <g clip-path="url(#bar2Clip)">
+    <rect x="542" y="218" width="245" height="7" rx="3.5" fill="#00e5ff" />
+    <rect x="480" y="218" width="70" height="7" fill="url(#shimmer)">
+      <animate attributeName="x" from="480" to="880" dur="3.2s" begin="0.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <text x="542" y="247" class="mono" font-size="11.5" fill="#e6edf3">Deep Learning &amp; MLOps</text>
+  <text x="874" y="247" text-anchor="end" class="mono" font-size="10.5" fill="#00ff66">LEVELING UP</text>
+  <rect x="542" y="254" width="332" height="7" rx="3.5" fill="#161b22" />
+  <g clip-path="url(#bar3Clip)">
+    <rect x="542" y="254" width="166" height="7" rx="3.5" fill="#00ff66" />
+    <rect x="480" y="254" width="70" height="7" fill="url(#shimmer)">
+      <animate attributeName="x" from="480" to="880" dur="3.6s" begin="1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
