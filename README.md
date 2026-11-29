@@ -101,16 +101,7 @@
 ### Live GitHub Telemetry
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=veereshmulge0808&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff66&icon_color=00e5ff&text_color=c9d1d9&ring_color=00ff66&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veereshmulge0808&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff66&text_color=c9d1d9" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=veereshmulge0808&hide_border=true&background=0D1117&ring=00FF66&fire=00FF66&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=veereshmulge0808&bg_color=0d1117&color=00ff66&line=00e5ff&point=ffffff&area=true&area_color=00ff66&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="./assets/telemetry.svg" alt="Auto-Updating GitHub Telemetry Dashboard" width="100%" />
 </p>
 
 <!-- Animated Waving Footer -->
