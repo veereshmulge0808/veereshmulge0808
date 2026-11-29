@@ -1,14 +1,51 @@
-# 💫 About Me:
-🔭 I'm currently working on Toxic Comment Moderator (a multi-label NLP classifier), AgriFlow<br>👯 I'm looking to collaborate on Machine learning pipelines, open-source Python/C++ tools, and hackathon builds<br>🤝 I'm looking for help with Scaling, deploying ML models in production, ML Engineering and ML Ops.<br>🌱 I'm currently learning Advanced Data Science, Multi-Label Classification, Machine Learning and Embedded Robotics<br>💬 Ask me about Python, C/C++, Machine Learning (pandas, recommendation systems), Robotics, or Linux workflows<br>
+<!-- Custom Animated Neural Network Header -->
+<p align="center">
+  <img src="./assets/neural-net.svg" alt="Charlie - Aspiring AI/ML Engineer Banner" width="100%" />
+</p>
 
+<!-- Animated Terminal Typing SVG -->
+<p align="center">
+  <a href="https://github.com/veereshmulge0808">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=740&lines=Aspiring+AI+%2F+ML+Engineer+—+learning+by+building+real+models;Shipping+NLP+classifiers%2C+recommender+systems+%26+applied+ML+apps;Leveling+up+in+Deep+Learning%2C+Model+Deployment+%26+MLOps;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+Scikit-learn+%E2%80%A2+Pandas+%E2%80%A2+NumPy+%E2%80%A2+Linux;There's+no+place+like+127.0.0.1" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/veeru._.0808) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/veeresh-mulge/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:veereshmulge0808@gmail.com) 
+<!-- Socials & Live Profile Counter -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/veeresh-mulge" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:veereshmulge0808@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF66" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/veeru._.0808" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF4D8D" alt="Instagram"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=veereshmulge0808&label=VIEWS&color=00ff66&style=for-the-badge" alt="Profile Views" />
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=veereshmulge0808&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=veereshmulge0808&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=veereshmulge0808&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
+### `>_` About Me
+
+```python
+class MLBuilder:
+    def __init__(self):
+        self.name = "Veeresh Mulge (Charlie)"
+        self.location = "Bengaluru, India"
+        self.goal = "Aspiring AI/ML Engineer"
+        self.focus_areas = [
+            "Machine Learning Pipelines",
+            "Multi-Label NLP Classification",
+            "Recommendation Systems",
+            "Applied AI for Real-World Problems",
+        ]
+        self.currently_learning = [
+            "Advanced Data Science & Deep Learning",
+            "Scaling & Deploying ML Models in Production",
+            "End-to-End MLOps Workflows",
+        ]
+        self.open_to = "ML collaborations, open-source Python/C++ tools, internships & hackathons"
+
+    def ask_me_about(self):
+        return ["Python", "C/C++", "Pandas & NumPy", "Scikit-learn", "Recommender Systems", "Linux"]
