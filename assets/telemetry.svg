@@ -46,7 +46,7 @@
   <!-- Top Header Bar -->
   <text x="26" y="27" class="mono" font-size="12" fill="#00ff66" font-weight="700">&gt;_ LIVE GITHUB TELEMETRY</text>
   <circle cx="690" cy="23" r="3.5" fill="#00ff66" class="blink"/>
-  <text x="874" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">AUTO-SYNCED: 2026-12-01 01:36 UTC</text>
+  <text x="874" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">AUTO-SYNCED: 2026-12-02 01:50 UTC</text>
   <line x1="20" y1="39" x2="880" y2="39" stroke="#30363d" stroke-width="1"/>
 
   <!-- TOP LEFT: Core GitHub Stats -->
@@ -94,9 +94,9 @@
 
   <!-- Current Streak -->
   <circle cx="450" cy="222" r="24" fill="#0d261e" stroke="#00ff66" stroke-width="3" class="ring-pulse" filter="url(#glow)"/>
-  <text x="450" y="230" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#00ff66">3</text>
+  <text x="450" y="230" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#00ff66">0</text>
   <text x="450" y="261" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#00e5ff">Current Streak</text>
-  <text x="450" y="276" text-anchor="middle" class="mono" font-size="10.5" fill="#8b949e">Nov 28 - Nov 30</text>
+  <text x="450" y="276" text-anchor="middle" class="mono" font-size="10.5" fill="#8b949e">No active streak</text>
 
   <!-- Longest Streak -->
   <text x="745" y="232" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#f0f6fc">3</text>
@@ -114,13 +114,13 @@
   <line x1="40" y1="355" x2="860" y2="355" stroke="#30363d" stroke-opacity="0.45" stroke-dasharray="3 3"/>
   <line x1="40" y1="380" x2="860" y2="380" stroke="#30363d" stroke-width="1"/>
 
-  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 380.0 L 124.8 380.0 L 153.1 380.0 L 181.4 380.0 L 209.7 376.2 L 237.9 380.0 L 266.2 380.0 L 294.5 380.0 L 322.8 380.0 L 351.0 372.3 L 379.3 333.8 L 407.6 376.2 L 435.9 380.0 L 464.1 380.0 L 492.4 380.0 L 520.7 376.2 L 549.0 380.0 L 577.2 380.0 L 605.5 380.0 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 372.3 L 803.4 330.0 L 831.7 360.8 L 860.0 380.0 L 860.0 380.0 L 40.0 380.0 Z" fill="url(#areaGrad)"/>
-  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 380.0 L 124.8 380.0 L 153.1 380.0 L 181.4 380.0 L 209.7 376.2 L 237.9 380.0 L 266.2 380.0 L 294.5 380.0 L 322.8 380.0 L 351.0 372.3 L 379.3 333.8 L 407.6 376.2 L 435.9 380.0 L 464.1 380.0 L 492.4 380.0 L 520.7 376.2 L 549.0 380.0 L 577.2 380.0 L 605.5 380.0 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 372.3 L 803.4 330.0 L 831.7 360.8 L 860.0 380.0" class="graph-line" filter="url(#glow)"/>
+  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 380.0 L 124.8 380.0 L 153.1 380.0 L 181.4 376.2 L 209.7 380.0 L 237.9 380.0 L 266.2 380.0 L 294.5 380.0 L 322.8 372.3 L 351.0 333.8 L 379.3 376.2 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 376.2 L 520.7 380.0 L 549.0 380.0 L 577.2 380.0 L 605.5 380.0 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 372.3 L 775.2 330.0 L 803.4 360.8 L 831.7 380.0 L 860.0 380.0 L 860.0 380.0 L 40.0 380.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 380.0 L 124.8 380.0 L 153.1 380.0 L 181.4 376.2 L 209.7 380.0 L 237.9 380.0 L 266.2 380.0 L 294.5 380.0 L 322.8 372.3 L 351.0 333.8 L 379.3 376.2 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 376.2 L 520.7 380.0 L 549.0 380.0 L 577.2 380.0 L 605.5 380.0 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 372.3 L 775.2 330.0 L 803.4 360.8 L 831.7 380.0 L 860.0 380.0" class="graph-line" filter="url(#glow)"/>
   <g filter="url(#glow)">
-    <circle cx="209.7" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="351.0" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="379.3" cy="333.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="407.6" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="520.7" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="775.2" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="803.4" cy="330.0" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="831.7" cy="360.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/>
+    <circle cx="181.4" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="322.8" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="351.0" cy="333.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="379.3" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="492.4" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="746.9" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="775.2" cy="330.0" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="803.4" cy="360.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/>
   </g>
 
-  <text x="40" y="399" class="mono" font-size="10" fill="#8b949e">Nov 02</text>
-  <text x="450" y="399" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Nov 17</text>
-  <text x="860" y="399" text-anchor="end" class="mono" font-size="10" fill="#8b949e">Dec 01</text>
+  <text x="40" y="399" class="mono" font-size="10" fill="#8b949e">Nov 03</text>
+  <text x="450" y="399" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Nov 18</text>
+  <text x="860" y="399" text-anchor="end" class="mono" font-size="10" fill="#8b949e">Dec 02</text>
 </svg>
