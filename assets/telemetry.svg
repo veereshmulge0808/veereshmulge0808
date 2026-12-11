@@ -46,17 +46,17 @@
   <!-- Top Header Bar -->
   <text x="26" y="27" class="mono" font-size="12" fill="#00ff66" font-weight="700">&gt;_ LIVE GITHUB TELEMETRY</text>
   <circle cx="690" cy="23" r="3.5" fill="#00ff66" class="blink"/>
-  <text x="874" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">AUTO-SYNCED: 2026-12-10 13:57 UTC</text>
+  <text x="874" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">AUTO-SYNCED: 2026-12-11 09:03 UTC</text>
   <line x1="20" y1="39" x2="880" y2="39" stroke="#30363d" stroke-width="1"/>
 
   <!-- TOP LEFT: Core GitHub Stats -->
   <text x="28" y="63" class="mono" font-size="11" fill="#00e5ff" font-weight="700">CORE STATS // PAST 12 MONTHS</text>
 
   <text x="28" y="96" class="mono" font-size="12" fill="#8b949e">Commits</text>
-  <text x="195" y="96" text-anchor="end" class="mono" font-size="14" fill="#f0f6fc" font-weight="700">73</text>
+  <text x="195" y="96" text-anchor="end" class="mono" font-size="14" fill="#f0f6fc" font-weight="700">77</text>
 
   <text x="235" y="96" class="mono" font-size="12" fill="#8b949e">Pull Requests</text>
-  <text x="415" y="96" text-anchor="end" class="mono" font-size="14" fill="#f0f6fc" font-weight="700">3</text>
+  <text x="415" y="96" text-anchor="end" class="mono" font-size="14" fill="#f0f6fc" font-weight="700">4</text>
 
   <text x="28" y="128" class="mono" font-size="12" fill="#8b949e">Total Stars</text>
   <text x="195" y="128" text-anchor="end" class="mono" font-size="14" fill="#00ff66" font-weight="700">0</text>
@@ -68,7 +68,7 @@
   <text x="195" y="160" text-anchor="end" class="mono" font-size="14" fill="#00e5ff" font-weight="700">10</text>
 
   <text x="235" y="160" class="mono" font-size="12" fill="#8b949e">1Y Contribs</text>
-  <text x="415" y="160" text-anchor="end" class="mono" font-size="14" fill="#00ff66" font-weight="700">90</text>
+  <text x="415" y="160" text-anchor="end" class="mono" font-size="14" fill="#00ff66" font-weight="700">95</text>
 
   <!-- Vertical Divider -->
   <line x1="444" y1="50" x2="444" y2="170" stroke="#30363d" stroke-dasharray="4 4"/>
@@ -76,9 +76,9 @@
   <!-- TOP RIGHT: Most Used Languages -->
   <text x="470" y="63" class="mono" font-size="11" fill="#00e5ff" font-weight="700">MOST USED LANGUAGES</text>
   <g clip-path="url(#langClip)">
-    <rect x="470.0" y="76" width="306.8" height="10" fill="#DA5B0B"/><rect x="776.8" y="76" width="54.2" height="10" fill="#3178c6"/><rect x="831.0" y="76" width="25.9" height="10" fill="#3572A5"/><rect x="856.9" y="76" width="6.7" height="10" fill="#f34b7d"/><rect x="863.6" y="76" width="6.1" height="10" fill="#e34c26"/><rect x="869.7" y="76" width="2.3" height="10" fill="#f1e05a"/>
+    <rect x="470.0" y="76" width="278.2" height="10" fill="#DA5B0B"/><rect x="748.2" y="76" width="55.1" height="10" fill="#3572A5"/><rect x="803.3" y="76" width="53.2" height="10" fill="#3178c6"/><rect x="856.5" y="76" width="6.0" height="10" fill="#f34b7d"/><rect x="862.5" y="76" width="5.5" height="10" fill="#e34c26"/><rect x="868.1" y="76" width="3.9" height="10" fill="#f1e05a"/>
   </g>
-  <circle cx="475" cy="106" r="4.5" fill="#DA5B0B"/><text x="486" y="110" class="mono" font-size="11.5" fill="#e6edf3">Jupyter Notebook</text><text x="660" y="110" text-anchor="end" class="mono" font-size="11" fill="#8b949e">76.3%</text><circle cx="683" cy="106" r="4.5" fill="#3178c6"/><text x="694" y="110" class="mono" font-size="11.5" fill="#e6edf3">TypeScript</text><text x="868" y="110" text-anchor="end" class="mono" font-size="11" fill="#8b949e">13.5%</text><circle cx="475" cy="130" r="4.5" fill="#3572A5"/><text x="486" y="134" class="mono" font-size="11.5" fill="#e6edf3">Python</text><text x="660" y="134" text-anchor="end" class="mono" font-size="11" fill="#8b949e">6.4%</text><circle cx="683" cy="130" r="4.5" fill="#f34b7d"/><text x="694" y="134" class="mono" font-size="11.5" fill="#e6edf3">C++</text><text x="868" y="134" text-anchor="end" class="mono" font-size="11" fill="#8b949e">1.7%</text><circle cx="475" cy="154" r="4.5" fill="#e34c26"/><text x="486" y="158" class="mono" font-size="11.5" fill="#e6edf3">HTML</text><text x="660" y="158" text-anchor="end" class="mono" font-size="11" fill="#8b949e">1.5%</text><circle cx="683" cy="154" r="4.5" fill="#f1e05a"/><text x="694" y="158" class="mono" font-size="11.5" fill="#e6edf3">JavaScript</text><text x="868" y="158" text-anchor="end" class="mono" font-size="11" fill="#8b949e">0.6%</text>
+  <circle cx="475" cy="106" r="4.5" fill="#DA5B0B"/><text x="486" y="110" class="mono" font-size="11.5" fill="#e6edf3">Jupyter Notebook</text><text x="660" y="110" text-anchor="end" class="mono" font-size="11" fill="#8b949e">69.2%</text><circle cx="683" cy="106" r="4.5" fill="#3572A5"/><text x="694" y="110" class="mono" font-size="11.5" fill="#e6edf3">Python</text><text x="868" y="110" text-anchor="end" class="mono" font-size="11" fill="#8b949e">13.7%</text><circle cx="475" cy="130" r="4.5" fill="#3178c6"/><text x="486" y="134" class="mono" font-size="11.5" fill="#e6edf3">TypeScript</text><text x="660" y="134" text-anchor="end" class="mono" font-size="11" fill="#8b949e">13.2%</text><circle cx="683" cy="130" r="4.5" fill="#f34b7d"/><text x="694" y="134" class="mono" font-size="11.5" fill="#e6edf3">C++</text><text x="868" y="134" text-anchor="end" class="mono" font-size="11" fill="#8b949e">1.5%</text><circle cx="475" cy="154" r="4.5" fill="#e34c26"/><text x="486" y="158" class="mono" font-size="11.5" fill="#e6edf3">HTML</text><text x="660" y="158" text-anchor="end" class="mono" font-size="11" fill="#8b949e">1.4%</text><circle cx="683" cy="154" r="4.5" fill="#f1e05a"/><text x="694" y="158" class="mono" font-size="11.5" fill="#e6edf3">JavaScript</text><text x="868" y="158" text-anchor="end" class="mono" font-size="11" fill="#8b949e">1.0%</text>
 
   <!-- Horizontal Divider -->
   <line x1="20" y1="184" x2="880" y2="184" stroke="#30363d" stroke-width="1"/>
@@ -88,7 +88,7 @@
   <line x1="595" y1="196" x2="595" y2="278" stroke="#30363d" stroke-width="1"/>
 
   <!-- Total Contributions -->
-  <text x="155" y="232" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#f0f6fc">90</text>
+  <text x="155" y="232" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#f0f6fc">95</text>
   <text x="155" y="255" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#c9d1d9">Total Contributions</text>
   <text x="155" y="273" text-anchor="middle" class="mono" font-size="10.5" fill="#8b949e">Dec 07 - Present</text>
 
@@ -114,13 +114,13 @@
   <line x1="40" y1="355" x2="860" y2="355" stroke="#30363d" stroke-opacity="0.45" stroke-dasharray="3 3"/>
   <line x1="40" y1="380" x2="860" y2="380" stroke="#30363d" stroke-width="1"/>
 
-  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 372.3 L 124.8 333.8 L 153.1 376.2 L 181.4 380.0 L 209.7 380.0 L 237.9 380.0 L 266.2 376.2 L 294.5 380.0 L 322.8 376.2 L 351.0 380.0 L 379.3 380.0 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 380.0 L 520.7 372.3 L 549.0 330.0 L 577.2 360.8 L 605.5 380.0 L 633.8 376.2 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 380.0 L 803.4 380.0 L 831.7 380.0 L 860.0 372.3 L 860.0 380.0 L 40.0 380.0 Z" fill="url(#areaGrad)"/>
-  <path d="M 40.0 380.0 L 68.3 380.0 L 96.6 372.3 L 124.8 333.8 L 153.1 376.2 L 181.4 380.0 L 209.7 380.0 L 237.9 380.0 L 266.2 376.2 L 294.5 380.0 L 322.8 376.2 L 351.0 380.0 L 379.3 380.0 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 380.0 L 520.7 372.3 L 549.0 330.0 L 577.2 360.8 L 605.5 380.0 L 633.8 376.2 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 380.0 L 803.4 380.0 L 831.7 380.0 L 860.0 372.3" class="graph-line" filter="url(#glow)"/>
+  <path d="M 40.0 380.0 L 68.3 372.3 L 96.6 333.8 L 124.8 376.2 L 153.1 380.0 L 181.4 380.0 L 209.7 380.0 L 237.9 376.2 L 266.2 380.0 L 294.5 376.2 L 322.8 380.0 L 351.0 380.0 L 379.3 380.0 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 372.3 L 520.7 330.0 L 549.0 360.8 L 577.2 380.0 L 605.5 376.2 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 380.0 L 803.4 380.0 L 831.7 353.1 L 860.0 380.0 L 860.0 380.0 L 40.0 380.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 40.0 380.0 L 68.3 372.3 L 96.6 333.8 L 124.8 376.2 L 153.1 380.0 L 181.4 380.0 L 209.7 380.0 L 237.9 376.2 L 266.2 380.0 L 294.5 376.2 L 322.8 380.0 L 351.0 380.0 L 379.3 380.0 L 407.6 380.0 L 435.9 380.0 L 464.1 380.0 L 492.4 372.3 L 520.7 330.0 L 549.0 360.8 L 577.2 380.0 L 605.5 376.2 L 633.8 380.0 L 662.1 380.0 L 690.3 380.0 L 718.6 380.0 L 746.9 380.0 L 775.2 380.0 L 803.4 380.0 L 831.7 353.1 L 860.0 380.0" class="graph-line" filter="url(#glow)"/>
   <g filter="url(#glow)">
-    <circle cx="96.6" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="124.8" cy="333.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="153.1" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="266.2" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="322.8" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="520.7" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="549.0" cy="330.0" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="577.2" cy="360.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="633.8" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="860.0" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/>
+    <circle cx="68.3" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="96.6" cy="333.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="124.8" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="237.9" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="294.5" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="492.4" cy="372.3" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="520.7" cy="330.0" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="549.0" cy="360.8" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="605.5" cy="376.2" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/><circle cx="831.7" cy="353.1" r="3" fill="#00ff66" stroke="#0d1117" stroke-width="1"/>
   </g>
 
-  <text x="40" y="399" class="mono" font-size="10" fill="#8b949e">Nov 11</text>
-  <text x="450" y="399" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Nov 26</text>
-  <text x="860" y="399" text-anchor="end" class="mono" font-size="10" fill="#8b949e">Dec 10</text>
+  <text x="40" y="399" class="mono" font-size="10" fill="#8b949e">Nov 12</text>
+  <text x="450" y="399" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Nov 27</text>
+  <text x="860" y="399" text-anchor="end" class="mono" font-size="10" fill="#8b949e">Dec 11</text>
 </svg>
